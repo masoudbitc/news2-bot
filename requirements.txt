@@ -1,0 +1,5 @@
+flask
+requests
+feedparser
+deep-translator
+beautifulsoup4
